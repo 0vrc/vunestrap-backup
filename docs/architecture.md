@@ -6,7 +6,7 @@ VuneStrap is one Windows program, `VuneStrap.exe`, written in C# with WPF on .NE
 
 Fishstrap is built on Bloxstrap and never renamed the source folder or the `Bloxstrap` namespace. VuneStrap keeps both. Renaming them would touch almost every file, hide VuneStrap's own changes in the history, and make it hard to bring over a fix from Fishstrap. Everything that a user, Windows or GitHub sees says VuneStrap: `App.ProjectName` supplies the name for folders, registry keys and mutexes.
 
-The first commit is Fishstrap 3.3.1 as published, so `git diff 10a9f8f` shows everything that VuneStrap changed.
+The first commit is Fishstrap 3.3.1 as published, so `git diff 12807c0` shows everything that VuneStrap changed.
 
 ## From start to Roblox
 
